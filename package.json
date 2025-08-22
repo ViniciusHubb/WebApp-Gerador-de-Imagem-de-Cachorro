@@ -1,0 +1,16 @@
+{
+  "name": "conectapi",
+  "version": "1.0.0",
+  "description": "Projeto Senac - ConectAPI",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.11.0"
+  }
+}
