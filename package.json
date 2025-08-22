@@ -2,10 +2,10 @@
   "name": "conectapi",
   "version": "1.0.0",
   "description": "Projeto Senac - ConectAPI",
-  "main": "index.js",
+  "main": "main.js",
   "type": "module",
   "scripts": {
-    "start": "node index.js"
+    "start": "node main.js"
   },
   "keywords": [],
   "author": "",
