@@ -1,0 +1,168 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 20px 10px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 500px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+  padding: 30px 20px;
+}
+
+h1 {
+  color: #333;
+  margin-top: 0;
+  font-size: 1.8rem;
+}
+
+.location-section {
+  margin: 20px 0;
+  padding: 15px;
+  background: #f5f5f5;
+  border-radius: 10px;
+}
+
+#infoLocalizacao {
+  margin-top: 10px;
+  padding: 10px;
+  background: #e8f5e9;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  color: #2e7d32;
+}
+
+label {
+  display: block;
+  margin: 15px 0 5px;
+  font-weight: 600;
+  color: #555;
+}
+
+select, button {
+  font-size: 1rem;
+  margin: 10px auto;
+  padding: 12px 20px;
+  width: 100%;
+  max-width: 300px;
+  box-sizing: border-box;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+select {
+  background: white;
+}
+
+button {
+  background: #4CAF50;
+  color: white;
+  border: none;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+button:hover:not(:disabled) {
+  background: #45a049;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+#botaoLocalizacao {
+  background: #2196F3;
+  max-width: 250px;
+}
+
+#botaoLocalizacao:hover:not(:disabled) {
+  background: #1976D2;
+}
+
+img {
+  margin-top: 20px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+img:hover {
+  transform: scale(1.02);
+}
+
+.install-prompt {
+  margin-top: 20px;
+  padding: 15px;
+  background: #fff3cd;
+  border: 2px solid #ffc107;
+  border-radius: 10px;
+}
+
+.install-prompt p {
+  margin: 0 0 10px;
+  font-weight: 600;
+}
+
+.install-prompt button {
+  max-width: 150px;
+  font-size: 0.9rem;
+  padding: 8px 15px;
+  margin: 5px;
+}
+
+#installBtn {
+  background: #4CAF50;
+}
+
+#dismissBtn {
+  background: #9e9e9e;
+}
+
+/* Responsividade aprimorada para mobile */
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+  
+  .container {
+    padding: 20px 15px;
+    border-radius: 10px;
+  }
+  
+  h1 {
+    font-size: 1.5rem;
+  }
+  
+  select, button {
+    max-width: 100%;
+  }
+  
+  .install-prompt button {
+    max-width: 45%;
+  }
+}
+
+/* Estilo para modo standalone (quando instalado) */
+@media (display-mode: standalone) {
+  body {
+    padding-top: 30px;
+  }
+}
